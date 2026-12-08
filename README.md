@@ -38,7 +38,18 @@ Production simulations were carried out using external HPC resources.
 
 ## Repository Contents
 
-The repository will contain selected analysis outputs, visualisations, and documentation of the computational workflow.
+The repository contains selected GROMACS analysis outputs (`.xvg` files) for the four ligand-bound systems.
+
+```text
+analysis/
+├── rmsd/
+├── rmsf/
+├── radius_of_gyration/
+├── hydrogen_bonds/
+└── sasa/
+
+figures/
+methodology/
 
 ## Important Note
 
@@ -53,4 +64,3 @@ Molecular dynamics analyses provide computational evidence of structural behavio
 
 - [RCSB Protein Data Bank: PfProRS structure 4WI1](https://www.rcsb.org/structure/4WI1)
 - Nakazawa Hewitt et al. (2016). *Biochemical and Structural Characterization of Selective Allosteric Inhibitors of the Plasmodium falciparum Drug Target, Prolyl-tRNA-synthetase*. ACS Infectious Diseases. [https://doi.org/10.1021/acsinfecdis.6b00078](https://doi.org/10.1021/acsinfecdis.6b00078)
-
